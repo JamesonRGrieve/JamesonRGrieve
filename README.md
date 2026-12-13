@@ -27,6 +27,10 @@ Apps for running small businesses on ERPNext:
 - [ServerFramework](https://github.com/JamesonRGrieve/ServerFramework) generates database models, GraphQL and REST endpoints, MCP tools, SDKs and tests from Pydantic models.
 - [ClientFramework](https://github.com/JamesonRGrieve/ClientFramework) is the Next.js front end that goes with it, built from smaller pieces like [auth](https://github.com/JamesonRGrieve/auth), [zod2gql](https://github.com/JamesonRGrieve/zod2gql) and [zephyrex-ui](https://github.com/JamesonRGrieve/zephyrex-ui).
 
+### Agentic AI
+
+I wrote most of AGInfrastructure, an agentic AI framework, and its front ends: [AGInterface](https://github.com/JamesonRGrieve/AGInterface), a modular chat for agentic systems, and [AGInteractive](https://github.com/JamesonRGrieve/AGInteractive), its modular interface.
+
 ### Tabletop and Foundry VTT
 
 - [zephyr-cartography](https://github.com/JamesonRGrieve/zephyr-cartography): road, river and terrain painting inside Foundry VTT, with its own [asset pack](https://github.com/JamesonRGrieve/zephyr-cartography-assets).
